@@ -1,0 +1,14 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+remappings = ['@openzeppelin/contracts=lib/openzeppelin-contracts/contracts',"lib/account-abstraction/=lib/account-abstraction/"]
+# See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options
+
+
+# Enable the optimizer
+optimizer = true
+# Set optimizer runs (1000 is a good default for complex code)
+optimizer_runs = 1000 
+# Use the experimental IR compilation pipeline
+via_ir = true 
